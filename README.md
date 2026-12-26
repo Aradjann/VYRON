@@ -13,7 +13,7 @@ Die Musik wird über YouTube gefunden. Für die Wiedergabe wird NewPipe Extracto
 ## Download
 
 Die aktuelle APK findest du hier:
-[Vyron herunterladen]([https://github.com/Aradjann/VYRON/releases/tag/vyron-latest])
+[Vyron herunterladen](https://github.com/Aradjann/VYRON/releases/tag/vyron-latest)
 
 Die App kann den Download-Link auch selbst teilen: *Reiter Info → App teilen*.
 
@@ -128,7 +128,7 @@ Die App unterstützt ARM64- und ARMv7-Geräte.
 
 ## Installation
 
-1. Die aktuelle APK aus dem [GitHub-Releases-Bereich](https://github.com/Aradjann/Yggdrasil-Releases/releases/tag/player-latest) herunterladen.
+1. Die aktuelle APK aus dem [GitHub-Releases-Bereich](https://github.com/Aradjann/VYRON/releases/tag/vyron-latest) herunterladen.
 2. Die APK auf dem Android-Gerät öffnen.
 3. Falls erforderlich, die Installation aus unbekannten Quellen erlauben.
 4. Vyron starten.
