@@ -13,7 +13,7 @@ Die Musik wird über YouTube gefunden. Für die Wiedergabe wird NewPipe Extracto
 ## Download
 
 Die aktuelle APK findest du hier:
-[Vyron herunterladen](https://github.com/Aradjann/Yggdrasil-Releases/releases/tag/player-latest)
+[Vyron herunterladen]([https://github.com/Aradjann/VYRON/releases/tag/vyron-latest])
 
 Die App kann den Download-Link auch selbst teilen: *Reiter Info → App teilen*.
 
