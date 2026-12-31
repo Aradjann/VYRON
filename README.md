@@ -6,7 +6,7 @@
 
 **Vyron** – Ein eigener Musik- und Radio-Player für Android mit YouTube-Suche, automatischen Musik-Mixes und Offline-Bibliothek.
 
-Vyron ist ein Android-Musikplayer, der direkt auf dem Gerät arbeitet. Er benötigt keinen eigenen Server und keine zusätzliche Discord-Verbindung.
+Vyron arbeitet direkt auf dem Gerät. Die App benötigt keinen eigenen Server und keine zusätzliche Discord-Verbindung.
 
 Die Musik wird über YouTube gefunden. Für die Wiedergabe wird NewPipe Extractor verwendet, während yt-dlp die Suche, Radio-Mixes und das Speichern von Titeln übernimmt.
 
@@ -17,65 +17,64 @@ Die aktuelle APK findest du hier:
 
 Die App kann den Download-Link auch selbst teilen: *Reiter Info → App teilen*.
 
+## VYRON Assistent
+
+Zu Vyron gibt es den [VYRON Assistenten](https://github.com/Aradjann/VyronAssistent). Du erreichst ihn auch direkt über den Reiter *Info*.
+
 ## Funktionen
 
 ### Player
 
-- Wiedergabe von YouTube-Musiktiteln
-- Anzeige von Titel, Interpret und Cover
-- Wiedergabesteuerung mit Pause, Weiter und Zurück
-- Fortschrittsanzeige und Titel-Wiederholung
+- Wiedergabe von YouTube-Musiktiteln mit Titel, Interpret und Cover
+- Pause, Weiter, Zurück, Zufall und Wiederholen
+- Fortschrittsanzeige mit drehender Schallplatte, Springen durch Drehen
+- Sleep-Timer mit sanftem Ausblenden
 - Automatisches Überspringen fehlerhafter Titel
-- Einstellbare Audioqualität
-- Der zuletzt gespielte Titel wird beim Start der App angezeigt, getrennt für Radio-Mix und Offline-Modus. Beim Umschalten des Offline-Modus wechselt die Anzeige zwischen dem letzten Mix- und dem letzten Offline-Titel.
+- Einstellbare Audioqualität, Lautstärke angleichen und Surround (je nach Gerät)
+- Anzeige des zuletzt gespielten Titels beim Start, getrennt für Radio-Mix und Offline-Modus
 
 ### Warteschlange
 
-- Eigener Tab **Warteschlange** neben Player, Bibliothek und Optionen
-- Alle Titel der aktuellen Wiedergabeliste auf einen Blick
-- Der laufende Titel ist hervorgehoben, bereits gespielte Titel sind abgedunkelt
-- Tippen auf einen Titel spielt ihn sofort ab
+- Eigener Tab mit allen Titeln der aktuellen Wiedergabe
+- Antippen spielt sofort ab, gedrückt halten spielt als Nächstes oder entfernt den Titel
+- Im Querformat und am TV zeigt der Player die nächsten 5 Titel
 
 ### Radio und automatische Musik-Mixes
 
-- Automatische YouTube-Mixes passend zu einem Suchbegriff
-- Ähnliche Titel werden automatisch hinzugefügt
-- Vermeidung doppelter Titel
-- Automatisches Vorladen kommender Titel
+- Automatische YouTube-Mixes passend zu Suchbegriff oder Link
+- Findet die Suche nur lange Videos, dient eines davon als Startpunkt für den Mix
+- Ähnliche Titel werden automatisch nachgeladen, Doppelte aussortiert
+- Vorladen kommender Titel
 - Einstellbare maximale Titellänge
 - Offline-Radio mit gespeicherten Titeln
 
-### Suche
+### Suche und Links
 
-- Suche nach Titeln und Künstlern
+- Suche nach Titeln, Künstlern und Genres mit Suchverlauf
 - Direkte Eingabe von YouTube-Links
-- Wiedergabe direkt aus den Suchergebnissen
-- Einzelne Titel oder ganze Ergebnislisten können direkt gespeichert werden
-- YouTube-Links können über die Android-Teilen-Funktion an Vyron übergeben werden
+- YouTube-Links über die Android-Teilen-Funktion an Vyron übergeben
+- Kopierte YouTube-Links erkennt Vyron beim Öffnen und bietet die Wiedergabe an
 
 ### Offline-Bibliothek
 
-- Musik direkt auf dem Gerät speichern
-- Unterstützung verschiedener Audioformate, abhängig vom verfügbaren Quellstream
-- Speicherung von Coverbildern und Titelinformationen
-- Eigener Speicher- und Bibliotheksordner auswählbar (inklusive Unterordner)
-- Vier Ansichten, angelehnt an gängige Offline-Player: **Ordner**, **Alben**, **Interpreten** und **Titel**
+- Ansichten: **Ordner**, **Alben**, **Interpreten**, **Titel**, **Playlists** und **Verlauf**
+- Favoriten und eigene Playlists
 - Zufällige Wiedergabe aus der gesamten Bibliothek
-- Der Bibliotheks-Index wird gespeichert und nicht bei jedem Öffnen neu gelesen. Neu einlesen kannst du in den Optionen unter *Speichern & Bibliothek → Bibliothek neu einlesen*.
-- Lange Listen werden in Blöcken geladen und bleiben auch bei vielen Titeln flüssig
+- Eigener Speicher- und Bibliotheksordner inklusive Unterordner
+- Gespeicherter Bibliotheks-Index, neu einlesen unter *Einstellungen → Bibliothek & Speicher*
 
 ### Downloads
 
-- Download-Warteschlange mit Fortschrittsanzeige
-- In der Benachrichtigung wird nur der Titel angezeigt, der gerade geladen wird, mit den Knöpfen **Abbrechen** (aktueller Download) und **Alle abbrechen**
-- Im Dialog *Download-Warteschlange* können wartende Downloads abgebrochen, fehlgeschlagene erneut gestartet und fertige oder fehlgeschlagene Einträge aus der Liste entfernt werden
+- Einzelnen Titel oder die ganze Warteschlange speichern
+- Eigener Ordnername beim Speichern der Warteschlange
+- MP3, M4A oder Opus mit Cover und Titelinformationen
+- Bis zu drei Downloads gleichzeitig
+- Download-Warteschlange mit Fortschritt, Abbrechen und erneutem Versuch
 
 ### Visualizer
 
-- Animierte Audio-Visualisierung
-- Verschiedene Darstellungsstile
-- Einstellbare Empfindlichkeit und Farben
-- Coverdarstellung mit visuellen Effekten
+- Animierte Neon-Balken über dem Cover
+- Einstellbare Empfindlichkeit und Farbe
 
 Die Audioaufnahme-Berechtigung wird ausschließlich für den Visualizer benötigt. Es werden keine Mikrofonaufnahmen erstellt.
 
@@ -83,23 +82,17 @@ Die Audioaufnahme-Berechtigung wird ausschließlich für den Visualizer benötig
 
 - Integration als Medien-App für Android Auto
 - Zugriff auf Radio und gespeicherte Musik
-- Bedienung über die Fahrzeug-Mediensteuerung
-- Unterstützung von Android TV mit eigenem Banner
-- Bedienung über Fernbedienung und Fokusnavigation
+- Unterstützung von Android TV mit eigenem Banner und Fernbedienung
 
 ### Weitere Funktionen
 
 - Automatische Aktualisierung von yt-dlp
-- Optionaler Import von YouTube-Cookies
-- Diagnoseprotokoll zur Fehlersuche
-- Prüfung auf App-Updates (auf Wunsch einmal täglich beim Start) und Installation direkt aus der App
+- Update-Prüfung beim Start (höchstens einmal pro Stunde) und Installation direkt aus der App
+- Backup: Einstellungen, Playlists, Statistiken und Download-Warteschlange exportieren und importieren
 - Rundgang durch die wichtigsten Funktionen
-- Einstellungen für Wiedergabe, Qualität, Speicherorte und Visualizer
-- Info-Bereich mit Version und Entwickler sowie „App teilen“ (Download-Link) und Update-Suche
+- Diagnoseprotokoll zur Fehlersuche
 
 ## Technischer Aufbau
-
-Vyron basiert auf Kotlin und Android.
 
 | Komponente | Aufgabe |
 |---|---|
@@ -109,14 +102,6 @@ Vyron basiert auf Kotlin und Android.
 | yt-dlp | Suche, Radio-Mixes und Downloads |
 | FFmpeg | Verarbeitung und Konvertierung von Audiodateien |
 | Kotlin Coroutines | Hintergrundaufgaben |
-
-### Wiedergabe
-
-Für die normale Wiedergabe werden Audio-Streams mit NewPipe Extractor aufgelöst. Die Wiedergabe erfolgt anschließend über AndroidX Media3.
-
-Falls die Stream-Auflösung fehlschlägt, steht yt-dlp als Rückfalllösung zur Verfügung.
-
-Die aufgelösten Stream-Adressen werden zeitlich begrenzt zwischengespeichert, damit sie bei Bedarf erneut verwendet werden können.
 
 ## Voraussetzungen
 
@@ -128,16 +113,14 @@ Die App unterstützt ARM64- und ARMv7-Geräte.
 
 ## Installation
 
-1. Die aktuelle APK aus dem [GitHub-Releases-Bereich](https://github.com/Aradjann/VYRON/releases/tag/vyron-latest) herunterladen.
+1. Die aktuelle APK aus dem [GitHub-Release](https://github.com/Aradjann/VYRON/releases/tag/vyron-latest) herunterladen.
 2. Die APK auf dem Android-Gerät öffnen.
 3. Falls erforderlich, die Installation aus unbekannten Quellen erlauben.
 4. Vyron starten.
 
-Spätere Updates erkennt die App selbst und bietet sie unter *Einstellungen → System & Diagnose → Nach App-Update suchen* an.
+Spätere Updates erkennt die App selbst. Manuell suchst du unter *Info → Nach App-Update suchen*.
 
 ## Entwicklung und Build
-
-Das Projekt verwendet:
 
 - JDK 17
 - Gradle 8.9
@@ -147,10 +130,10 @@ Entwickler: [Aradjann](https://github.com/Aradjann)
 
 ## Datenschutz
 
-- Die App benötigt keinen eigenen Yggdrasil-Server.
-- Die Wiedergabe und Verarbeitung erfolgen direkt auf dem Android-Gerät.
-- Cookies können optional lokal importiert werden.
-- Die App benötigt eine Internetverbindung für Online-Funktionen.
+- Die App benötigt keinen eigenen Server.
+- Wiedergabe und Verarbeitung erfolgen direkt auf dem Android-Gerät.
+- Die Zwischenablage wird nur gelesen, um kopierte YouTube-Links anzubieten.
+- Für Online-Funktionen ist eine Internetverbindung nötig.
 - Der Visualizer erstellt keine Mikrofonaufnahmen.
 
 Bei der Nutzung von YouTube werden entsprechende Anfragen an YouTube über die verwendeten Extraktionsbibliotheken gestellt.
